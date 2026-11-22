@@ -15,6 +15,8 @@ export PATH="$HOME/go/bin:$PATH"
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
+[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
+
 # Automatically remove duplicates from these arrays
 typeset -U path PATH
 
