@@ -28,13 +28,13 @@ export LS_COLORS="${LS_COLORS}:ow=01;34:"
 DISABLE_AUTO_TITLE="true"
 
 plugins=(
+mise
 copyfile
 copypath
 docker
 docker-compose
 fzf
 git
-mise
 python
 rbw
 web-search
