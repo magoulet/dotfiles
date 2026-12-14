@@ -19,8 +19,8 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo(), { description = "Toggle pseud
 -- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only -- commented out to avoid conflict with vim focus keys
 
 -- Screenshots
-hl.bind("SHIFT + SUPER + 3", hl.dsp.exec_cmd('grim -g "$(slurp)" - | swappy -f -'), { description = "Screenshot region (swappy)" })
-hl.bind("SHIFT + SUPER + 4", hl.dsp.exec_cmd('grim - | swappy -f -'), { description = "Screenshot fullscreen (swappy)" })
+hl.bind("SHIFT + SUPER + 3", hl.dsp.exec_cmd('grim -g "$(slurp)" - | satty -f -'), { description = "Screenshot region (satty)" })
+hl.bind("SHIFT + SUPER + 4", hl.dsp.exec_cmd('grim - | satty -f -'), { description = "Screenshot fullscreen (satty)" })
 
 -- Lock screen and menus
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("hyprlock"), { description = "Lock screen" })

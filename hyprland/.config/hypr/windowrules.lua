@@ -48,3 +48,13 @@ hl.window_rule({
     float = true,
     center = true,
 })
+
+-- Satty
+hl.window_rule({
+    name  = "Satty",
+    match = {
+        title = "^[Ss]atty$",
+    },
+    float = true,
+    center = true,
+})
